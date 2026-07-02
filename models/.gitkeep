@@ -1,0 +1,2 @@
+# Keep this directory in git so that models can be written here upon training.
+# Binaries (*.pkl) are ignored.

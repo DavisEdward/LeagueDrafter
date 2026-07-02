@@ -62,7 +62,7 @@ This elegant representation has major benefits:
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/yourusername/LeagueDrafter.git
+git clone https://github.com/DavisEdward/LeagueDrafter.git
 cd LeagueDrafter
 ```
 
